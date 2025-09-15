@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+    />
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Travel Toor</title>
+</head>
+<body>
+    <nav>
+        <div class="nav-header">
+            <div class="nav-logo">
+                <a href="#">Travel <span>Toor</span></a>
+            </div>
+            <div class="nav-menu-btn" id="menu-btn">
+                <i class="ri-menu-3-line"></i>
+            </div>
+        </div>
+        <ul class="nav-links" id="nav-linkss">
+            <li>
+                <a href="#inicio">Inicio</a>
+            </li>
+            <li>
+                <a href="#sobre">Sobre</a>
+            </li>
+            <li>
+                <a href="#pacotes">Pacotes</a>
+            </li>
+            <li>
+                <a href="#contato">Contato</a>
+            </li>
+        </ul>
+        <div class="nav-btns">
+            <button class="btn">Registrar</button>
+        </div>
+    </nav>
+
+    <header class="section-container header-container" id="inicio">
+        <div class="header-content">
+            <h1><span>Vamos</span> criar uma jornada memorável </h1>
+            <p class="section-description">
+                Embarque em uma aventura inesquecível conosco! Descubra destinos de tirar o fôlego, crie memórias inesquecíveis e torne cada viagem inesquecível.
+            </p>
+            <form action="/">
+                <div class="input-group">
+                    <label for="location">Localização</label>
+                    <input type="text" name="location" placeholder="Saaraa">
+                </div>
+                
+                <div class="input-group">
+                    <label for="date">Data</label>
+                    <input type="text" name="date" placeholder="26 Mar, fri">
+                </div>
+
+                <div class="input-group">
+                    <label for="price">Preço</label>
+                    <input type="text" name="price" placeholder="R$: 3.500,00">
+                </div>
+            </form>
+        </div>
+        <div class="header-image">
+            <img src="/imagens/header-1.jpg" alt="">
+            <img src="/imagens/header-2.jpg" alt="">
+            <img src="/imagens/header-3.jpg" alt="">
+        </div>
+    </header>
+
+    <section class="section-container choose-container" id="sobre">
+        <div class="choose-image">
+            <img src="/imagens/choose.jpg" alt="">
+        </div>
+        <div class="choose-content">
+            <p class="section-subheader">Por que nos escolher?</p>
+            <h2 class="section-header">Planeje sua viagem <span>agora</span></h2>
+            <ul class="choose-list">
+                <li>
+                    <span><i class="ri-verified-badge-fill"></i></span>
+                    <div>
+                        <h4>Garantia do Melhor Preço</h4>
+                        <p>
+                            Garantimos que você obtenha as tarifas mais competitivas para seus planos de viagem, tornando os destinos dos seus sonhos acessíveis.
+                        </p>
+                    </div>
+                </li>
+                <li>
+                    <span><i class="ri-calendar-fill"></i></span>
+                    <div>
+                        <h4>Opções de reserva</h4>
+                        <p>
+                            Experimente a facilidade de opções de reserva flexíveis, adaptadas à sua agenda e preferências.
+                        </p>
+                    </div>
+                </li>
+                <li>
+                    <span><i class="ri-road-map-fill"></i></span>
+                    <h4>Revisando o Mapa da Trilha</h4>
+                    <p>
+                        Navegue em sua aventura com nossos mapas de trilhas personalizados, projetados para experiências de viagem tranquilas e agradáveis.
+                    </p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section-container popular-container" id="pacotes">
+        <img src="/imagens/bg.png" alt="" class="popular-bg">
+        <p class="section-subheader">Destinos Famosos</p>
+        <h2 class="section-header">Nossos <span> Destinos populares</span></h2>
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="popular-card">
+                        <img src="/imagens/popular-1.jpg" alt="">
+                        <div class="popular-content">
+                            <div class="popular-rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                4.0(34) 😊
+                            </div>
+                            <h4>Lakshadweep</h4>
+                            <p><span>R$: 28.000.00</span> Por pessoa</p>
+                            <div class="popular-card-footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i></span> 4 Dias
+                                </div>
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i></span> 15+
+                                </div>
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i></span> India
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="popular-card">
+                        <img src="/imagens/popular-2.jpg" alt="">
+                        <div class="popular-content">
+                            <div class="popular-rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                4.5(55) 😘
+                            </div>
+                            <h4>Kaziranga</h4>
+                            <p><span>R$: 15.000.00</span> Por pessoa</p>
+                            <div class="popular-card-footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i></span> 2 Dias
+                                </div>
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i></span> 10+
+                                </div>
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i></span> India
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="popular-card">
+                        <img src="/imagens/popular-3.jpg" alt="">
+                        <div class="popular-content">
+                            <div class="popular-rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                4.2(45) 😊
+                            </div>
+                            <h4>Templo do Sol</h4>
+                            <p><span>R$: 18.000.00</span> Por pessoa</p>
+                            <div class="popular-card-footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i></span> 3 Dias
+                                </div>
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i></span> 20+
+                                </div>
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i></span> India
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="popular-card">
+                        <img src="/imagens/popular-4.jpg" alt="">
+                        <div class="popular-content">
+                            <div class="popular-rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                4.8(25) 😘
+                            </div>
+                            <h4>Caxemira</h4>
+                            <p><span>R$: 30.000.00</span> Por pessoa</p>
+                            <div class="popular-card-footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i></span> 5 Dias
+                                </div>
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i></span> 10+
+                                </div>
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i></span> India
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="popular-card">
+                        <img src="/imagens/popular-5.jpg" alt="">
+                        <div class="popular-content">
+                            <div class="popular-rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                4.0(15) 😊
+                            </div>
+                            <h4>Kanyakumari</h4>
+                            <p><span>R$: 15.000.00</span> Por pessoa</p>
+                            <div class="popular-card-footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i></span> 3 Dias
+                                </div>
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i></span> 20+
+                                </div>
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i></span> India
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-container explore-container">
+        <div class="explore-image">
+            <img src="/imagens/explore.jpg" alt="">
+        </div>
+        <div class="explore-content">
+            <p class="section-subheader">Explore conosco</p>
+            <h2 class="section-header">
+                Escolha destinos de sonho para <span> explorar o mundo</span>
+            </h2>
+            <p class="section-description">
+                Descubra um mundo de maravilhas! Selecione destinos dos sonhos da nossa lista selecionada e comece sua jornada para explorar paisagens de tirar o fôlego, culturas vibrantes e experiências inesquecíveis.
+            </p>
+            <div class="explore-btn">
+                <button class="btn">Sobre Nos</button>
+            </div>
+            <div class="explore-grid">
+                <div>
+                    <h4>14</h4>
+                    <p>Anos <br> Experiência</p>
+                </div>
+                <div>
+                    <h4>67+</h4>
+                    <p>Destinos <br> Celebrações</p>
+                </div>
+                <div>
+                    <h4>320+</h4>
+                    <p>Clientes <br> Satisfeitos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-container client-container">
+        <img src="/imagens/bg.png" alt="" class="client-bg">
+        <p class="section-subheader">O que nossos clientes dizem?</p>
+        <h2 class="section-header"><span>Depoimentos</span> de clientes</h2>
+        <div class="client-card active">
+            <img src="/imagens/client-1.jpg" alt="">
+            <div class="client-content">
+                <h4>Emma Johnson</h4>
+                <h5>Blogueira de viagens</h5>
+                <p>
+                    Esta plataforma de viagens transformou meus sonhos da lista de desejos em realidade! O processo de reserva foi tranquilo, e a equipe deles forneceu excelentes orientações sobre os pontos turísticos imperdíveis. Cada passo foi tranquilo, e mal posso esperar para planejar minha próxima aventura com eles. Recomendo muito!
+                </p>
+            </div>
+        </div>
+
+        <div class="client-card">
+            <img src="/imagens/client-2.jpg" alt="">
+            <div class="client-content">
+                <h4>Sophia Lee</h4>
+                <h5>Engenheira de Sofware</h5>
+                <p>
+                    Viajar com este serviço foi uma delícia! As opções flexíveis de reserva me deram a liberdade de planejar no meu próprio ritmo, e os itinerários detalhados garantiram que eu não perdesse nada importante. Senti que eles realmente se importaram em criar a experiência de viagem perfeita para mim. Absolutamente maravilhoso!
+                </p>
+            </div>
+        </div>
+
+        <div class="client-card">
+            <img src="/imagens/client-3.jpg" alt="">
+            <div class="client-content">
+                <h4>Michael Roberts</h4>
+                <h5>Fotógrafo</h5>
+                <p>
+                    Como fotógrafo, encontrar lugares pitorescos é fundamental, e esta plataforma superou minhas expectativas. Eles não só facilitaram a reserva, como também me ajudaram a descobrir algumas joias escondidas incríveis. A atenção aos detalhes tornou minha viagem inesquecível e sem complicações!
+                </p>
+            </div>
+        </div>
+
+        <div class="client-btns">
+            <button class="btn" id="prev">
+                <i class="ri-arrow-left-line"></i>
+            </button>
+            <button class="btn" id="next">
+                <i class="ri-arrow-right-line"></i>
+            </button>
+        </div>
+    </section>
+
+    <section class="section-container subscribe-container" id="contato">
+        <h2 class="section-header">
+            Assine para receber as últimas notícias <span> sobre nós</span>
+        </h2>
+        <p class="section-description">
+            Fique por dentro das últimas ofertas de viagens, destaques de destinos e ofertas exclusivas. Assine agora e não perca nenhuma novidade e atualizações incríveis sobre nossos serviços!
+        </p>
+        <form action="/">
+            <input type="text" placeholder="Seu email..">
+            <button class="btn">Inscrever - se</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="section-container footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <a href="#">TravelToor</a>
+                </div>
+                <p>
+                    Explore o mundo conosco! Conecte-se através das nossas redes sociais, encontre links rápidos para recursos essenciais e tenha acesso a suporte 24 horas por dia, 7 dias por semana, para facilitar o seu planejamento de viagens.
+                </p>
+                <ul class="footer-socials">
+                    <li>
+                        <a href="#"><i class="ri-facebook-fill"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="ri-twitter-fill"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="ri-instagram-line"></i></a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Serviços</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Sobre nos</a></li>
+                    <li><a href="#">Destinos</a></li>
+                    <li><a href="#">Serviços</a></li>
+                    <li><a href="#">Contato</a></li>
+                    <li><a href="#">Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Instagram</h4>
+                <div class="footer-col-flex">
+                    <img src="/imagens/instagram-1.jpg" alt="">
+                    <img src="/imagens/instagram-2.jpg" alt="">
+                    <img src="/imagens/instagram-3.jpg" alt="">
+                    <img src="/imagens/instagram-4.jpg" alt="">
+                    <img src="/imagens/instagram-5.jpg" alt="">
+                    <img src="/imagens/instagram-6.jpg" alt="">
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Contanto</h4>
+                <div class="footer-links">
+                    <li>
+                        <a href="#">
+                            <span><i class="ri-phone-fill"></i></span> +99 99999-9999
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span><i class="ri-map-pin-fill"></i></span> Rio Pomba, Minas Gerais
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span><i class="ri-mail-fill"></i></span> info@carrental.com.br
+                        </a>
+                    </li>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bar">
+            Copyright &copy; 2025 Lucas Coutinho || Todos os direitos reservados
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>
